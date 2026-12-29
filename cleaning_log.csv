@@ -1,0 +1,17 @@
+step,rows_affected
+drop exact duplicates,66
+monthly_income text to float,796
+casing/whitespace: department,923
+casing/whitespace: overtime,825
+business_travel typos,341
+negative monthly_income set to missing,10
+impute distance_from_home_km,243
+impute job_satisfaction,212
+impute environment_satisfaction,323
+impute engagement_survey_score,313
+impute monthly_income,217
+impute education_field,431
+drop impossible age / negative distance,47
+winsorise distance,289
+winsorise monthly_income,80
+impute unparsed dates,0
